@@ -1,0 +1,15 @@
+* inverter pun pmos, pdn nmos
+*********************************
+.include cmosws.mod
+
+*dessin du circuit
+Vin 1 0 dc 3.3V
+Vdd 3 0 dc 3.3V
+
+* M1 PMOS drain gate source bulk L W
+M1 2 1 3 3 modp L=0.6U W=6U
+* M2 NMOS 
+M2 2 1 0 0 modn L=0.6U W=3U
+
+.dc Vin 0 3.3 50mv
+.end
